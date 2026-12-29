@@ -1,0 +1,9 @@
+project: savantenvs/cluster-api
+target: fuzz_kubeadm_types
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_kubeadm_types/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_kubeadm_types
+    libfuzzer: true
+    timeout: 5

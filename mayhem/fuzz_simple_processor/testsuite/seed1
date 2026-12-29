@@ -1,0 +1,4 @@
+a: ${FOO}
+b: ${BAR:=baz}
+c: ${BAZ:-x}
+d: $QUX

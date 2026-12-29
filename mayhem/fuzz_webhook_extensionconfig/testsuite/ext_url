@@ -1,0 +1,1 @@
+{"apiVersion":"runtime.cluster.x-k8s.io/v1beta2","kind":"ExtensionConfig","metadata":{"name":"ext"},"spec":{"clientConfig":{"url":"https://ext.example.com:9443/hooks"}}}

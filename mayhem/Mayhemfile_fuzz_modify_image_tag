@@ -1,0 +1,9 @@
+project: savantenvs/cluster-api
+target: fuzz_modify_image_tag
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_modify_image_tag/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_modify_image_tag
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,8 @@
+apiVersion: kubeadm.k8s.io/v1beta4
+kind: ClusterConfiguration
+controlPlaneEndpoint: cp.example.com:6443
+certificatesDir: /etc/k
+apiServer:
+  extraArgs:
+  - name: foo
+    value: bar

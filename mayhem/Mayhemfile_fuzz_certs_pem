@@ -1,0 +1,9 @@
+project: savantenvs/cluster-api
+target: fuzz_certs_pem
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_certs_pem/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_certs_pem
+    libfuzzer: true
+    timeout: 5

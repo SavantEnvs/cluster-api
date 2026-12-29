@@ -1,0 +1,1 @@
+{"apiVersion":"cluster.x-k8s.io/v1beta2","kind":"MachineHealthCheck","metadata":{"name":"mhc","namespace":"default"},"spec":{"clusterName":"c","selector":{"matchLabels":{"a":"b"}},"checks":{"nodeStartupTimeoutSeconds":600,"unhealthyNodeConditions":[{"type":"Ready","status":"Unknown","timeoutSeconds":300}]},"remediation":{"triggerIf":{"unhealthyLessThanOrEqualTo":"40%"}}}}

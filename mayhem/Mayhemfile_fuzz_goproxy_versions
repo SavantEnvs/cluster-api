@@ -1,0 +1,9 @@
+project: savantenvs/cluster-api
+target: fuzz_goproxy_versions
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_goproxy_versions/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_goproxy_versions
+    libfuzzer: true
+    timeout: 5

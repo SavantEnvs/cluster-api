@@ -1,0 +1,9 @@
+project: savantenvs/cluster-api
+target: fuzz_repository_components
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_repository_components/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_repository_components
+    libfuzzer: true
+    timeout: 5

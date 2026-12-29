@@ -1,0 +1,3 @@
+{"apiVersion":"cluster.x-k8s.io/v1beta2","kind":"Cluster","metadata":{"name":"c","namespace":"default"},"spec":{"topology":{"classRef":{"name":"cc"},"version":"v1.30.0","controlPlane":{"replicas":3},"workers":{"machineDeployments":[{"class":"md","name":"md-0","replicas":2}]}}}}
+---
+{"apiVersion":"cluster.x-k8s.io/v1beta2","kind":"ClusterClass","metadata":{"name":"cc","namespace":"default"},"spec":{"controlPlane":{"templateRef":{"apiVersion":"controlplane.cluster.x-k8s.io/v1beta2","kind":"KubeadmControlPlaneTemplate","name":"cpt"}},"infrastructure":{"templateRef":{"apiVersion":"infrastructure.cluster.x-k8s.io/v1beta2","kind":"DockerClusterTemplate","name":"it"}}}}

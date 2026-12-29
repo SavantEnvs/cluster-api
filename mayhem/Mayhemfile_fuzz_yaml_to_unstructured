@@ -1,0 +1,9 @@
+project: savantenvs/cluster-api
+target: fuzz_yaml_to_unstructured
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_yaml_to_unstructured/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_yaml_to_unstructured
+    libfuzzer: true
+    timeout: 5
